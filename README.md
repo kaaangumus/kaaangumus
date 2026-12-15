@@ -33,5 +33,8 @@ repository ships the index so it works without network access.
 
 ## Writing
 
-Turkish field notes on web security, defense and research:
-[kaangumus.ninja](https://kaangumus.ninja)
+Turkish field notes on web security, defense and research.
+
+---
+
+[kaangumus.ninja](https://kaangumus.ninja) · [LinkedIn](https://www.linkedin.com/in/kaaangumus/)
