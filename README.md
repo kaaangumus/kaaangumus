@@ -6,9 +6,6 @@
 Penetration tester and red teamer. Most of my work is Active Directory attack paths, web
 application assessments and internal network pivots.
 
-Most of the tools here started as a script I kept rewriting during engagements. They stay
-small on purpose.
-
 ---
 
 ## Projects
@@ -26,11 +23,11 @@ repository ships the index so it works without network access.
 - **Red team** — Active Directory attack paths, pivoting, privilege escalation, engagement
   reporting
 - **Active Directory** — BloodHound, NetExec, Impacket
-- **Web** — Burp Suite
+- **Web** — <img src="https://cdn.simpleicons.org/burpsuite/6b7280" width="15" height="15" alt=""> Burp Suite
 - **SOC (L1)** — alert triage, log analysis, IOC validation, ticket escalation
-- **Detection** — Splunk, Wireshark, VirusTotal
-- **Environment** — Kali Linux, Docker
-- **Code** — Python, Go, PHP, PowerShell, Bash
+- **Detection** — <img src="https://cdn.simpleicons.org/splunk/6b7280" width="15" height="15" alt=""> Splunk, <img src="https://cdn.simpleicons.org/wireshark/6b7280" width="15" height="15" alt=""> Wireshark, <img src="https://cdn.simpleicons.org/virustotal/6b7280" width="15" height="15" alt=""> VirusTotal
+- **Environment** — <img src="https://cdn.simpleicons.org/kalilinux/6b7280" width="15" height="15" alt=""> Kali Linux, <img src="https://cdn.simpleicons.org/docker/6b7280" width="15" height="15" alt=""> Docker
+- **Code** — <img src="https://cdn.simpleicons.org/python/6b7280" width="15" height="15" alt=""> Python, <img src="https://cdn.simpleicons.org/go/6b7280" width="15" height="15" alt=""> Go, <img src="https://cdn.simpleicons.org/php/6b7280" width="15" height="15" alt=""> PHP, PowerShell, <img src="https://cdn.simpleicons.org/gnubash/6b7280" width="15" height="15" alt=""> Bash
 
 ---
 
