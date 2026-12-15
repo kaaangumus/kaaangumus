@@ -23,11 +23,14 @@ repository ships the index so it works without network access.
 
 ## Stack
 
+- **Red team** — Active Directory attack paths, pivoting, privilege escalation, engagement
+  reporting
 - **Active Directory** — BloodHound, NetExec, Impacket
 - **Web** — Burp Suite
+- **SOC (L1)** — alert triage, log analysis, IOC validation, ticket escalation
 - **Detection** — Splunk, Wireshark, VirusTotal
 - **Environment** — Kali Linux, Docker
-- **Code** — Go, Python, Bash
+- **Code** — Python, Go, PHP, PowerShell, Bash
 
 ---
 
