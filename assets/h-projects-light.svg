@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="76" viewBox="0 0 560 76" role="img" aria-label="01 — Projects">
+  <rect x="0" y="10" width="6" height="6" fill="#b45309"/>
+  <text x="16" y="17" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" letter-spacing="2.8" fill="#b45309">01</text>
+  <text x="560" y="17" text-anchor="end" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11" letter-spacing="3" fill="#6b7280">SELECTED WORK</text>
+  <text x="-1" y="56" font-family="Georgia,'Times New Roman',serif" font-size="35" fill="#111827">Projects</text>
+  <line x1="0" y1="70" x2="560" y2="70" stroke="#d1d5db" stroke-width="1"/>
+</svg>
