@@ -9,7 +9,7 @@ SOC (L1) triage: alert investigation, log analysis, IOC validation and ticket es
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-projects-dark.svg">
-  <img src="assets/h-projects-light.svg" alt="01 — Selected work: Projects" width="560">
+  <img src="assets/h-projects-light.svg" alt="01 — Selected work: Projects" width="100%">
 </picture>
 
 ### [palm](https://github.com/kaaangumus/palm)
@@ -44,22 +44,17 @@ montana -q "apache rce"
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.svg">
-  <img src="assets/h-stack-light.svg" alt="02 — Field kit: Stack" width="560">
+  <img src="assets/h-stack-light.svg" alt="02 — Field kit: Stack" width="100%">
 </picture>
 
-| Focus | Tools and scope |
-| :--- | :--- |
-| **Red team** | Active Directory attack paths, pivoting, privilege escalation, engagement reporting |
-| **Active Directory** | BloodHound, NetExec, Impacket |
-| **Web** | <img src="https://cdn.simpleicons.org/burpsuite" width="15" height="15" alt=""> Burp Suite |
-| **SOC (L1)** | Alert triage, log analysis, IOC validation, ticket escalation |
-| **Detection** | <img src="https://cdn.simpleicons.org/splunk/CE006F" width="15" height="15" alt=""> Splunk, <img src="https://cdn.simpleicons.org/wireshark" width="15" height="15" alt=""> Wireshark, <img src="https://cdn.simpleicons.org/virustotal" width="15" height="15" alt=""> VirusTotal |
-| **Environment** | <img src="https://cdn.simpleicons.org/kalilinux" width="15" height="15" alt=""> Kali Linux, <img src="https://cdn.simpleicons.org/docker" width="15" height="15" alt=""> Docker |
-| **Code** | <img src="https://cdn.simpleicons.org/python" width="15" height="15" alt=""> Python, <img src="https://cdn.simpleicons.org/go" width="15" height="15" alt=""> Go, <img src="https://cdn.simpleicons.org/php" width="15" height="15" alt=""> PHP, PowerShell, <img src="https://cdn.simpleicons.org/gnubash" width="15" height="15" alt=""> Bash |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="Stack: red team, Active Directory, web, SOC L1, detection, environment and code tools" width="100%">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-writing-dark.svg">
-  <img src="assets/h-writing-light.svg" alt="03 — Turkish notes: Writing" width="560">
+  <img src="assets/h-writing-light.svg" alt="03 — Turkish notes: Writing" width="100%">
 </picture>
 
 Turkish field notes on web security and Active Directory: PHP2Shell, Kerberoasting,
