@@ -12,11 +12,12 @@ application assessments and internal network pivots.
 
 **[palm](https://github.com/kaaangumus/palm)** `Go` — Subdomain triage for bug bounty
 pipelines. Reads `subfinder`, `assetfinder` or file input, deduplicates, checks liveness
-and flags takeover candidates. `v0.7.7`
+and flags takeover candidates across 37 provider fingerprints. Cross-platform binaries
+with SHA-256 checksums; `-update` swaps the binary in place. `v0.7.7`
 
 **[montana-framework](https://github.com/kaaangumus/montana-framework)** `Go` — Offline
 exploit search for Kali. A local, searchable index in the spirit of searchsploit; the
-repository ships the index so it works without network access.
+repository ships 39,408 exploit records, so lookups work without network access.
 
 ## Stack
 
