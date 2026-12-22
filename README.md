@@ -41,11 +41,11 @@ exploit code.
 | :--- | :--- |
 | **Red team** | Active Directory attack paths, pivoting, privilege escalation, engagement reporting |
 | **Active Directory** | BloodHound, NetExec, Impacket |
-| **Web** | <img src="https://cdn.simpleicons.org/burpsuite/6b7280" width="15" height="15" alt=""> Burp Suite |
+| **Web** | <img src="https://cdn.simpleicons.org/burpsuite" width="15" height="15" alt=""> Burp Suite |
 | **SOC (L1)** | Alert triage, log analysis, IOC validation, ticket escalation |
-| **Detection** | <img src="https://cdn.simpleicons.org/splunk/6b7280" width="15" height="15" alt=""> Splunk, <img src="https://cdn.simpleicons.org/wireshark/6b7280" width="15" height="15" alt=""> Wireshark, <img src="https://cdn.simpleicons.org/virustotal/6b7280" width="15" height="15" alt=""> VirusTotal |
-| **Environment** | <img src="https://cdn.simpleicons.org/kalilinux/6b7280" width="15" height="15" alt=""> Kali Linux, <img src="https://cdn.simpleicons.org/docker/6b7280" width="15" height="15" alt=""> Docker |
-| **Code** | <img src="https://cdn.simpleicons.org/python/6b7280" width="15" height="15" alt=""> Python, <img src="https://cdn.simpleicons.org/go/6b7280" width="15" height="15" alt=""> Go, <img src="https://cdn.simpleicons.org/php/6b7280" width="15" height="15" alt=""> PHP, PowerShell, <img src="https://cdn.simpleicons.org/gnubash/6b7280" width="15" height="15" alt=""> Bash |
+| **Detection** | <img src="https://cdn.simpleicons.org/splunk/CE006F" width="15" height="15" alt=""> Splunk, <img src="https://cdn.simpleicons.org/wireshark" width="15" height="15" alt=""> Wireshark, <img src="https://cdn.simpleicons.org/virustotal" width="15" height="15" alt=""> VirusTotal |
+| **Environment** | <img src="https://cdn.simpleicons.org/kalilinux" width="15" height="15" alt=""> Kali Linux, <img src="https://cdn.simpleicons.org/docker" width="15" height="15" alt=""> Docker |
+| **Code** | <img src="https://cdn.simpleicons.org/python" width="15" height="15" alt=""> Python, <img src="https://cdn.simpleicons.org/go" width="15" height="15" alt=""> Go, <img src="https://cdn.simpleicons.org/php" width="15" height="15" alt=""> PHP, PowerShell, <img src="https://cdn.simpleicons.org/gnubash" width="15" height="15" alt=""> Bash |
 
 ---
 
